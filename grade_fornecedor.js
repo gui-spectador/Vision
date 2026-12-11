@@ -1,1 +1,1 @@
-(window.COFRE_ARQ = window.COFRE_ARQ || {}).GRADE_FORNECEDOR = "qdSy8fjNSrnHoAFMQhjBs6L3GFnnmJeIJSMWUSReU8LzQjVJ95wuwb+/rNAMeM18fDc=";
+(window.COFRE_ARQ = window.COFRE_ARQ || {}).GRADE_FORNECEDOR = "x+jVbjyROOMOtQqHgsUxfoWXwBDhHlRaxpBXq5M5vvKndN4zPUKtTvGVmm4TZLP6i0w=";
